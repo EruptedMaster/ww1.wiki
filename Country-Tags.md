@@ -115,7 +115,8 @@ PER = "countries/Persia.txt"
 
 PHI = "countries/Philippines.txt"
 
-PRU = "countries/Peru.txt"(edited)
+PRU = "countries/Peru.txt"
+
 SAF = "countries/South Africa.txt"
 
 SAU = "countries/Saudi Arabia.txt"
