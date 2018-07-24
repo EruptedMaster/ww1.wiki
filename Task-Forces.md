@@ -4,6 +4,7 @@
 * King Hades
 * Delta
 * Eagle020
+* CasteL
 
 
 ## GFX
