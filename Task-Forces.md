@@ -5,6 +5,7 @@
 * Delta
 * Eagle020
 * CasteL
+* Norwagan Duck
 
 
 ## GFX
