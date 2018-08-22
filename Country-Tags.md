@@ -234,3 +234,5 @@ QAT = "countries/Qatar.txt"
 TRU = "countries/UAE.txt"
 
 BOS = "countries/Bosnia-Herzegovina.txt"
+
+MOR = "countries/Morocco.txt"
