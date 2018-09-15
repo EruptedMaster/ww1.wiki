@@ -1,6 +1,5 @@
 ## Focus Tree
 **Leader: TheErupted**
-* Der Kaiser
 * King Hades
 * Delta
 * Eagle020
@@ -9,15 +8,16 @@
 
 
 ## GFX
-**Leader: Der Kaiser**
+**Leader: The Erupted**
 * Tonyisepik1
-* TheErupted
+* Comrade Doggo
 * Thomas Erak
-* _Leldy_
+
 
 ## Event Chains
 **Leader: Eagle020**
-* GuiDerGeek
+* DZNation
+* pasta
 * Martha
 
 ## Map
