@@ -236,3 +236,5 @@ TRU = "countries/UAE.txt"
 BOS = "countries/Bosnia-Herzegovina.txt"
 
 MOR = "countries/Morocco.txt"
+
+AUH = "countries/Austria-Hungary.txt"
