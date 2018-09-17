@@ -1,4 +1,5 @@
 All current country TAGs:
+
 GER    = "countries/Germany.txt"
 
 ENG = "countries/United Kingdom.txt"
@@ -238,3 +239,5 @@ BOS = "countries/Bosnia-Herzegovina.txt"
 MOR = "countries/Morocco.txt"
 
 AUH = "countries/Austria-Hungary.txt"
+
+OTE = "countries/Ottomans.txt"
