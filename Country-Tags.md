@@ -240,4 +240,4 @@ MOR = "countries/Morocco.txt"
 
 AUH = "countries/Austria-Hungary.txt"
 
-OTE = "countries/Ottomans.txt"
+OTE = "countries/Ottoman Empire.txt"
