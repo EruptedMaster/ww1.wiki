@@ -4,7 +4,6 @@
 * Delta
 * James-aponte
 * Erebus
-* Stalloneism in One Country
 * DuckieDuckie
 
 
